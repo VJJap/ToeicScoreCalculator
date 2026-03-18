@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toeic-score-calculator.vercel.app/sitemap.xml
